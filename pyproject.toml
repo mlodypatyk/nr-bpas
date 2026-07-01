@@ -1,0 +1,13 @@
+[project]
+name = "newcomers"
+
+version = "1.0.0"
+
+dependencies = [
+    "mysql.connector",
+    "python-dotenv",
+    "ipykernel"
+]
+
+[tool.setuptools]
+py-modules = []
